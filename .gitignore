@@ -1,0 +1,11 @@
+build/
+.gradle/
+.idea/
+local.properties
+*.apk
+*.aab
+*.jks
+*.p12
+capturas/
+datos_ia.npz
+tools/pesos/

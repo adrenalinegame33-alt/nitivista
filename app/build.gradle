@@ -1,0 +1,6 @@
+plugins{id 'com.android.application'}
+android{
+ namespace 'com.nitivista.app'
+ compileSdk 35
+ defaultConfig{applicationId 'com.nitivista.app';minSdk 34;targetSdk 35;versionCode 26;versionName '26.0'}
+}
